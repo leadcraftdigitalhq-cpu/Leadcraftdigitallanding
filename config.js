@@ -1,6 +1,6 @@
 // The only file you need to edit to switch things on. Leave a value as "" to keep it off.
 window.LEADCRAFT_CONFIG = {
-  FORMSPREE_ID: "",            // the code after /f/ in your Formspree endpoint. REQUIRED for the form.
+  FORMSPREE_ID: "https://formspree.io/f/xyejbwev",            // the code after /f/ in your Formspree endpoint. REQUIRED for the form.
 
   // Option A: Google Tag Manager (if set, the three values below are ignored)
   GTM_ID: "",                  // looks like GTM-XXXXXXX
